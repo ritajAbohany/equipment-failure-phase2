@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+venv/
+.venv/
+# The trained model is created by the trainer service
+models/*
+!models/.gitkeep
